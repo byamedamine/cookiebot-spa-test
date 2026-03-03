@@ -7,14 +7,7 @@ export default function Home() {
         <h1>Cookiebot SPA Bug Reproduction</h1>
         <p>
           This is a <strong>React Single-Page Application</strong> built to
-          reproduce the JavaScript error that occurs when a user clicks
-          "Change your consent" on the Cookie Declaration page after saving
-          their consent via the Cookiebot banner.
-        </p>
-        <p className="muted">
-          The bug happens <em>only</em> in SPAs because client-side navigation
-          doesn't trigger a full page reload, so the Cookiebot declaration
-          script fails to re-initialize properly.
+          reproduce the JavaScript errors
         </p>
       </section>
 
@@ -26,8 +19,7 @@ export default function Home() {
             clear cookies first).
           </li>
           <li>
-            When the Cookiebot consent banner appears, click{" "}
-            <code>Allow all cookies</code> or toggle categories and hit{" "}
+            When the Cookiebot consent banner appears, hit{" "}
             <code>Save my preferences</code>.
           </li>
           <li>
